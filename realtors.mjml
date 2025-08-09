@@ -1,0 +1,683 @@
+<mjml>
+  <mj-head>
+    <mj-title>Open House Design 2</mj-title>
+    <mj-font name="Inter" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" name="Playfair Display" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" />
+
+
+    <mj-style>
+
+
+
+      .price-box {
+      background-color: rgba(55, 75, 255, 0.75); /* Black with 75% transparency */
+      color: white; /* White text color */
+      padding: 10px; /* Padding around the text */
+      margin-top: 5px; /* Space between the price and the box */
+      }
+
+      .link {
+      color: #1e1e1e !important;
+      text-decoration: underline !important;
+      }
+
+      .radius img {
+      border-radius: 50% !important;
+      }
+
+      /*
+      .bg-opacity {
+      background-image: linear-gradient(0deg, #374bff 0%, rgba(55, 75, 255, 0.60) 20%, rgba(1, 25, 36, 0) 67.5%, rgba(1, 25, 36, 0.00) 100%) !important;
+      opacity: 0.95 !important;
+      }
+      */
+      @media only screen and (max-width:480px) {
+
+      .section > table > tbody > tr > td {
+      padding-left: 20px !important;
+      padding-right: 20px !important;
+      }
+
+      .pl-62 {
+      padding-left: 62px !important;
+      padding-right: 0px !important;
+      }
+
+      .px-10 > table > tbody > tr > td{
+      padding-left: 10px !important;
+      padding-right: 10px !important;
+      }
+
+      .fs-1 > div{
+      font-size:30px !important;
+      line-height: 34px !important;
+      }
+
+      .fs-2 >div{
+      font-size:14px !important;
+      line-height: 18px !important;
+      }
+
+      .fs-18 >div{
+      font-size:18px !important;
+      line-height: 20px !important;
+      }
+
+      .fs-20 {
+        font-size:20px !important;
+        line-height: 24px !important;
+        }
+
+      .fs-12b a{
+      font-size:12px !important;
+      line-height: 14px !important;
+      }
+
+      .pt-1 > table > tbody > tr > td {
+      padding-top: 20px !important;
+      }
+
+      .pt-1b {
+      padding-top: 20px !important;
+      }
+
+      .pt-30 > table > tbody > tr > td{
+      padding-top: 30px !important;
+      }
+
+      .pt-22 {
+      padding-top: 22px !important;
+      }
+
+      .h-82 >div {
+      height:82px !important;
+      }
+
+      .h-100 {
+      height:100px !important;
+      }
+
+      .img-center table,
+      .img-center img{
+      margin: 0 auto !important;
+      }
+
+      .a-center{
+      display: none !important;
+      }
+
+      .text-center > div {
+      text-align: center !important;
+      }
+
+      .bg-c > table > tbody > tr > td {
+      background-size: contain !important;
+      background-position: top !important;
+      }
+
+      .socials {
+      text-align: center !important;
+      }
+
+      .no-br br {
+      display: none !important;
+      }
+
+      .triangle-box {
+      background-color: rgba(55, 75, 255, 0.75); /* Black with 75% transparency */
+      color: white; /* White text color */
+      padding: 10px; /* Padding around the text */
+      margin-top: 5px; /* Space between the price and the box */
+      }
+
+       .triangle-box2 {
+      background-color: rgba(255, 255, 255, 0.75); /* Black with 75% transparency */
+      color: white; /* White text color */
+      padding: 10px; /* Padding around the text */
+      margin-top: 5px; /* Space between the price and the box */
+      }
+
+      .triangle-bg {
+      background-image:unset !important;
+      }
+
+      }
+
+      @media only screen and (max-width:425px){
+      .pt-20 {
+      padding-top: 20px !important;
+      }
+
+      .section0 {
+      padding-left: 0px !important;
+      padding-right: 0px !important;
+      }
+
+      .h-70 >div {
+      height:70px !important;
+      }
+      }
+
+      @media only screen and (max-width:375px){
+
+      .h-50 >div {
+      height:50px !important;
+      }
+      }
+
+      @media only screen and (max-width:340px){
+
+      .h-18 >div {
+      height:18px !important;
+      }
+      }
+
+    </mj-style>
+  </mj-head>
+  <mj-body width="600px" background-color="#F5f5f5">
+
+
+
+    <!-- HEADER LOGO -->
+    <mj-section css-class="section" background-color="#ffffff" padding="20px 40px 40px 40px">
+      <mj-column width="100%">
+        <mj-image href="#" css-class="logo img-center" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/56f0ef65-2ade-49da-c943-e8b36df44a6e.png" alt="realtors logo" width="116px" padding="0px 0px 0px 0px" />
+
+        <mj-text css-class="fs-1 pt-1 no-br" font-family="'Inter', Arial, sans-serif" align="center" padding="32px 0px 0px 0px" font-size="56px" line-height="58px" font-weight="700" color="#1e1e1e">
+          Open House
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!--/ HEADER LOGO -->
+
+
+    <!-- LISTING 1-->
+    <mj-section css-class="section" background-color="#374bff" padding="30px 40px 0px 40px">
+      <mj-column width="100%">
+        <mj-text css-class="pt-1 no-br" font-family="'Inter', Arial, sans-serif" align="left" padding="0px 0px 0px 0px" font-size="16px" line-height="24px" font-weight="400" color="#ffffff">
+          Hi Name
+        </mj-text>
+
+        <!-- LISTING 1: description-->
+        <mj-text css-class="pt-2 fs-2" font-family="'Inter', Arial, sans-serif" align="left" padding="30px 0px 0px 0px" font-size="16px" line-height="24px" color="#ffffff">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.<br /><br />
+          <span class="fs-20" style="font-size:22px;font-weight:bold;">SEPTEMBER 24th <br /> 3:00 - 5:00 p.m.</span></mj-text>
+      </mj-column>
+    </mj-section>
+    <!--/ LISTING 1: description-->
+
+
+    <!-- LISTING 1 Image 1/Price Addres -->
+    <mj-wrapper css-class="section" background-color="#374bff" padding="10px 40px 2px 40px">
+      <mj-section css-class="section" padding="0px 0px" background-url="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/e2f949b6-f755-582b-f5a9-f261e5bfd102.jpg" background-repeat="no-repeat" background-size="cover">
+        <mj-column width="30%">
+
+          <mj-spacer css-class="mobile-listing h-82 h-50 h-18" height="332px" />
+        </mj-column>
+
+        <mj-column width="70%" vertical-align="bottom">
+          <mj-raw>
+            <tr>
+              <td align="center" bgcolor="#374bff" style="border-radius:0px;">
+                <div>
+              <td class="triangle-bg" background="https://mcusercontent.com/9380f98a34dc1d827b425b253/images/8b7bfd23-554e-a13f-5245-62f56e774fd1.png" style="vertical-align:top;padding:0 0 0 0; background-size:contain;background-position:center right;border-radius:0px;background-repeat:no-repeat;">
+                <table border="0" cellpadding="0" cellspacing="0" style="vertical-align:bottom;" role="presentation" style="" width="100%">
+                  <tbody>
+                    <tr>
+                      <td style="font-size:0px;word-break:break-word;">
+                        <div class="triangle" style="height:100px;line-height:100px;">&hairsp;</div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align="right" class="pt-20 pt-22 fs-18 section0 pl-62" style="font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;">
+                        <div class="triangle-box" style="font-family:Inter, Helvetica, sans-serif;font-size:24px;font-weight:400;line-height:26px;text-align:right;color:#ffffff;"><a href="#" style="color:#ffffff;text-decoration:none; width:auto; display:block;">
+                            <strong>$ 1 543 000 &nbsp;&nbsp;</strong> <br/>
+                            <span class="fs-12" style="font-size:14px;">1-11 Hamlin Street unit 2, Boston&nbsp;&nbsp;&nbsp;</span>
+                          </a></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+              </div>
+              </td>
+            </tr>
+          </mj-raw>
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+    <!--/ LISTING 1 Image 1/Price Addres -->
+
+
+    <!-- LISTING 1 images 2 and 3 -->
+    <mj-section css-class="section" background-color="#374bff" padding="10px 40px 2px 40px">
+      <mj-group>
+        <!-- LISTING 1 Square feet/ Bed /Baths -->
+        <mj-column width="36%">
+          <mj-social css-class="social fs-12b" padding="0px 0px 12px 0px" font-size="16px" icon-size="18px" mode="vertical" font-family="'Inter', Arial, sans-serif" color="#ffffff" align="left">
+            <mj-social-element href="#" border-radius="0" alt="Square feet icon" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/9907d17e-fb19-116a-6baa-49a3c72b16e3.png" padding="0px 6px 0px 4px">534 square feet
+            </mj-social-element>
+          </mj-social>
+
+          <mj-social css-class="social fs-12b" padding="0px 0 10px 0" font-size="16px" icon-size="18px" mode="vertical" font-family="'Inter', Arial, sans-serif" color="#ffffff" align="left">
+            <mj-social-element href="#" border-radius="0" alt="Beds icon" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/9dc06468-6864-8e74-a25a-5615bb67f1fb.png" padding="0px 6px 0px 4px">6 beds
+            </mj-social-element>
+          </mj-social>
+
+          <mj-social css-class="social fs-12b" padding="0px 0 0px 0" font-size="16px" icon-size="18px" mode="vertical" font-family="'Inter', Arial, sans-serif" color="#ffffff" align="left">
+            <mj-social-element href="#" border-radius="0" alt="Baths icon" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/fc2e83a8-2e13-e84c-6e10-3973fff3e250.png" padding="0px 6px 0px 4px">3 baths
+            </mj-social-element>
+          </mj-social>
+        </mj-column>
+        <!--/ LISTING 1 Square feet/ Bed /Baths -->
+
+        <!-- LISTING 1 Image2 -->
+        <mj-column width="32%" vertical-align="middle">
+          <mj-raw>
+            <tr>
+              <td align="left" class="logo img-center" style="font-size:0px;padding:0px 5px 0px 0px;word-break:break-word;">
+                <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;border-spacing:0px;">
+                  <tbody>
+                    <tr>
+                      <td style="width:160px;">
+                        <a href="#" target="_blank">
+                          <img alt="realtors logo" class="h-100 h-70" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/48f460c5-6895-8de8-1173-5b4f9fae5eab.jpg" style="border:0;display:block;outline:none;text-decoration:none;height:142px;width:100%;font-size:13px; object-fit:cover;object-position:center;" width="160" height="142" />
+                        </a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+          </mj-raw>
+        </mj-column>
+        <!--/ LISTING 1 Image2 -->
+
+        <!-- LISTING 1 Image 3 -->
+        <mj-column width="32%" vertical-align="middle">
+          <mj-raw>
+            <tr>
+              <td align="right" class="logo img-center" style="font-size:0px;padding:0px 0px 0px 5px;word-break:break-word;">
+                <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;border-spacing:0px;">
+                  <tbody>
+                    <tr>
+                      <td style="width:160px;">
+                        <a href="#" target="_blank">
+                          <img alt="realtors logo" class="h-100 h-70" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/1a27a2ef-4771-38aa-5827-86c8de369013.jpg" style="border:0;display:block;outline:none;text-decoration:none;height:142px;width:100%;font-size:13px;object-fit:cover;object-position:center;" width="160" height="142" />
+                        </a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+          </mj-raw>
+        </mj-column>
+      </mj-group>
+    </mj-section>
+    <!--/ LISTING 1 Image 3 -->
+    <!--/ LISTING 1 Images 2 and 3 -->
+
+
+    <!-- LISTING 1 CTA Button-->
+    <mj-section css-class="section" background-color="#374bff" padding="32px 40px 30px 40px">
+      <mj-column width="100%">
+        <mj-button href="#" css-class="pt-1b " text-align="center" font-family="'Inter', Arial, sans-serif;" line-height="100%" inner-padding="16px 50px" background-color="#ffffff" font-size="16px" font-weight="bold" color="#374bff" border-radius="30px" padding="0px 0px 0px 0px" width="100%">
+          see listing</mj-button>
+      </mj-column>
+    </mj-section>
+    <!--/ LISTING 1 CTA Button-->
+    <!--/ LISTING 1-->
+
+
+
+    <!-- LISTING 2-->
+    <mj-section css-class="section pt-30" background-color="#ffffff" padding="60px 40px 0px 40px">
+      <mj-column width="100%">
+      
+        <!-- LISTING 2: description-->
+        <mj-text css-class="fs-2" font-family="'Inter', Arial, sans-serif" align="left" padding="0px 0px 0px 0px" font-size="16px" line-height="24px" color="#1d1d1d">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.<br /><br />
+          <span class="fs-20" style="font-size:22px;font-weight:bold;">SEPTEMBER 24th <br /> 3:00 - 5:00 p.m.</span></mj-text>
+      </mj-column>
+    </mj-section>
+    <!--/ LISTING 2: description-->
+
+
+    <!-- LISTING 2 Image 1/Price Addres -->
+    <mj-wrapper css-class="section" background-color="#ffffff" padding="10px 40px 0px 40px">
+      <mj-section css-class="section" padding="0px 0px" background-url="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/e2f949b6-f755-582b-f5a9-f261e5bfd102.jpg" background-repeat="no-repeat" background-size="cover">
+        <mj-column width="30%">
+
+          <mj-spacer css-class="mobile-listing h-82 h-50 h-18" height="332px" />
+        </mj-column>
+
+        <mj-column width="70%" vertical-align="bottom">
+          <mj-raw>
+            <tr>
+              <td align="center" bgcolor="#ffffff" style="border-radius:0px;">
+                <div>
+              <td class="triangle-bg" background="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/e5763be4-42fb-a036-4d99-41ea822f9800.png" style="vertical-align:top;padding:0 0 0 0; background-size:contain;background-position:center right;border-radius:0px;background-repeat:no-repeat;">
+                <table border="0" cellpadding="0" cellspacing="0" style="vertical-align:bottom;" role="presentation" style="" width="100%">
+                  <tbody>
+                    <tr>
+                      <td style="font-size:0px;word-break:break-word;">
+                        <div class="triangle" style="height:100px;line-height:100px;">&hairsp;</div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align="right" class="pt-20 pt-22 fs-18 section0 pl-62" style="font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;">
+                        <div class="triangle-box2" style="font-family:Inter, Helvetica, sans-serif;font-size:24px;font-weight:400;line-height:26px;text-align:right;color:#1d1d1d;"><a href="#" style="color:#1d1d1d;text-decoration:none; width:auto; display:block;">
+                            <strong>$ 1 543 000 &nbsp;&nbsp;</strong> <br/>
+                            <span class="fs-12" style="font-size:14px; display: block;padding-top: 4px;">1-11 Hamlin Street unit 2, Boston&nbsp;&nbsp;&nbsp;</span>
+                          </a></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+              </div>
+              </td>
+            </tr>
+          </mj-raw>
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+    <!--/ LISTING 2 Image 1/Price Addres -->
+
+
+    <!-- LISTING 2 images 2 and 3 -->
+    <mj-section css-class="section" background-color="#ffffff" padding="10px 40px 2px 40px">
+      <mj-group>
+        <!-- LISTING 2 Square feet/ Bed /Baths -->
+        <mj-column width="36%">
+          <mj-social css-class="social fs-12b" padding="0px 0px 12px 0px" font-size="16px" icon-size="18px" mode="vertical" font-family="'Inter', Arial, sans-serif" color="#1d1d1d" align="left">
+            <mj-social-element href="#" border-radius="0" alt="Square feet icon" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/8e6d4096-d79c-d6b9-c2b2-488b76bea694.png" padding="0px 6px 0px 4px">534 square feet
+            </mj-social-element>
+          </mj-social>
+
+          <mj-social css-class="social fs-12b" padding="0px 0 10px 0" font-size="16px" icon-size="18px" mode="vertical" font-family="'Inter', Arial, sans-serif" color="#1d1d1d" align="left">
+            <mj-social-element href="#" border-radius="0" alt="Beds icon" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/ca1cce1c-2ee8-dd1a-19b9-f2d0994621fb.png" padding="0px 6px 0px 4px">6 beds
+            </mj-social-element>
+          </mj-social>
+
+          <mj-social css-class="social fs-12b" padding="0px 0 0px 0" font-size="16px" icon-size="18px" mode="vertical" font-family="'Inter', Arial, sans-serif" color="#1d1d1d" align="left">
+            <mj-social-element href="#" border-radius="0" alt="Baths icon" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/5d1aac82-3cfc-abc9-4e8d-f6ef84777f10.png" padding="0px 6px 0px 4px">3 baths
+            </mj-social-element>
+          </mj-social>
+        </mj-column>
+        <!--/ LISTING 2 Square feet/ Bed /Baths -->
+
+        <!-- LISTING 2 Image2 -->
+        <mj-column width="32%" vertical-align="middle">
+          <mj-raw>
+            <tr>
+              <td align="left" class="logo img-center" style="font-size:0px;padding:0px 5px 0px 0px;word-break:break-word;">
+                <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;border-spacing:0px;">
+                  <tbody>
+                    <tr>
+                      <td style="width:160px;">
+                        <a href="#" target="_blank">
+                          <img alt="realtors logo" class="h-100 h-70" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/48f460c5-6895-8de8-1173-5b4f9fae5eab.jpg" style="border:0;display:block;outline:none;text-decoration:none;height:142px;width:100%;font-size:13px; object-fit:cover;object-position:center;" width="160" height="142" />
+                        </a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+          </mj-raw>
+        </mj-column>
+        <!--/ LISTING 2 Image2 -->
+
+        <!-- LISTING 2 Image 3 -->
+        <mj-column width="32%" vertical-align="middle">
+          <mj-raw>
+            <tr>
+              <td align="right" class="logo img-center" style="font-size:0px;padding:0px 0px 0px 5px;word-break:break-word;">
+                <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;border-spacing:0px;">
+                  <tbody>
+                    <tr>
+                      <td style="width:160px;">
+                        <a href="#" target="_blank">
+                          <img alt="realtors logo" class="h-100 h-70" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/1a27a2ef-4771-38aa-5827-86c8de369013.jpg" style="border:0;display:block;outline:none;text-decoration:none;height:142px;width:100%;font-size:13px;object-fit:cover;object-position:center;" width="160" height="142" />
+                        </a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+          </mj-raw>
+        </mj-column>
+      </mj-group>
+    </mj-section>
+    <!--/ LISTING 2 Image 3 -->
+    <!--/ LISTING 2 Images 2 and 3 -->
+
+
+    <!-- LISTING 2 CTA Button-->
+    <mj-section css-class="section" background-color="#ffffff" padding="32px 40px 30px 40px">
+      <mj-column width="100%">
+        <mj-button href="#" css-class="pt-1b " text-align="center" font-family="'Inter', Arial, sans-serif;" line-height="100%" inner-padding="16px 50px" background-color="#1d1d1d" font-size="16px" font-weight="bold" color="#ffffff" border-radius="30px" padding="0px 0px 0px 0px" width="100%">
+          see listing</mj-button>
+      </mj-column>
+    </mj-section>
+    <!--/ LISTING 2 CTA Button-->
+    <!--/ LISTING 2-->
+
+
+      <!-- LISTING 3-->
+    <mj-section css-class="section pt-30" background-color="#374bff" padding="60px 40px 0px 40px">
+      <mj-column width="100%">
+              <!-- LISTING 3: description-->
+        <mj-text css-class="fs-2" font-family="'Inter', Arial, sans-serif" align="left" padding="0px 0px 0px 0px" font-size="16px" line-height="24px" color="#ffffff">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco.<br /><br />
+          <span class="fs-20" style="font-size:22px;font-weight:bold;">SEPTEMBER 24th <br /> 3:00 - 5:00 p.m.</span></mj-text>
+      </mj-column>
+    </mj-section>
+    <!--/ LISTING 3: description-->
+
+
+    <!-- LISTING 3 Image 1/Price Addres -->
+    <mj-wrapper css-class="section" background-color="#374bff" padding="10px 40px 2px 40px">
+      <mj-section css-class="section" padding="0px 0px" background-url="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/e2f949b6-f755-582b-f5a9-f261e5bfd102.jpg" background-repeat="no-repeat" background-size="cover">
+        <mj-column width="30%">
+
+          <mj-spacer css-class="mobile-listing h-82 h-50 h-18" height="332px" />
+        </mj-column>
+
+        <mj-column width="70%" vertical-align="bottom">
+          <mj-raw>
+            <tr>
+              <td align="center" bgcolor="#374bff" style="border-radius:0px;">
+                <div>
+              <td class="triangle-bg" background="https://mcusercontent.com/9380f98a34dc1d827b425b253/images/8b7bfd23-554e-a13f-5245-62f56e774fd1.png" style="vertical-align:top;padding:0 0 0 0; background-size:contain;background-position:center right;border-radius:0px;background-repeat:no-repeat;">
+                <table border="0" cellpadding="0" cellspacing="0" style="vertical-align:bottom;" role="presentation" style="" width="100%">
+                  <tbody>
+                    <tr>
+                      <td style="font-size:0px;word-break:break-word;">
+                        <div class="triangle" style="height:100px;line-height:100px;">&hairsp;</div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td align="right" class="pt-20 pt-22 fs-18 section0 pl-62" style="font-size:0px;padding:0px 0px 0px 0px;word-break:break-word;">
+                        <div class="triangle-box" style="font-family:Inter, Helvetica, sans-serif;font-size:24px;font-weight:400;line-height:26px;text-align:right;color:#ffffff;"><a href="#" style="color:#ffffff;text-decoration:none; width:auto; display:block;">
+                            <strong>$ 1 543 000 &nbsp;&nbsp;</strong> <br/>
+                            <span class="fs-12" style="font-size:14px;">1-11 Hamlin Street unit 2, Boston&nbsp;&nbsp;&nbsp;</span>
+                          </a></div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+              </div>
+              </td>
+            </tr>
+          </mj-raw>
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+    <!--/ LISTING 3 Image 1/Price Addres -->
+
+
+    <!-- LISTING 3 Images 2 and 3 -->
+    <mj-section css-class="section" background-color="#374bff" padding="10px 40px 2px 40px">
+      <mj-group>
+        <!-- LISTING 3 Square feet/ Bed /Baths -->
+        <mj-column width="36%">
+          <mj-social css-class="social fs-12b" padding="0px 0px 12px 0px" font-size="16px" icon-size="18px" mode="vertical" font-family="'Inter', Arial, sans-serif" color="#ffffff" align="left">
+            <mj-social-element href="#" border-radius="0" alt="Square feet icon" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/9907d17e-fb19-116a-6baa-49a3c72b16e3.png" padding="0px 6px 0px 4px">534 square feet
+            </mj-social-element>
+          </mj-social>
+
+          <mj-social css-class="social fs-12b" padding="0px 0 10px 0" font-size="16px" icon-size="18px" mode="vertical" font-family="'Inter', Arial, sans-serif" color="#ffffff" align="left">
+            <mj-social-element href="#" border-radius="0" alt="Beds icon" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/9dc06468-6864-8e74-a25a-5615bb67f1fb.png" padding="0px 6px 0px 4px">6 beds
+            </mj-social-element>
+          </mj-social>
+
+          <mj-social css-class="social fs-12b" padding="0px 0 0px 0" font-size="16px" icon-size="18px" mode="vertical" font-family="'Inter', Arial, sans-serif" color="#ffffff" align="left">
+            <mj-social-element href="#" border-radius="0" alt="Baths icon" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/fc2e83a8-2e13-e84c-6e10-3973fff3e250.png" padding="0px 6px 0px 4px">3 baths
+            </mj-social-element>
+          </mj-social>
+        </mj-column>
+        <!--/ LISTING 3 Square feet/ Bed /Baths -->
+
+        <!-- LISTING 3 Image2 -->
+        <mj-column width="32%" vertical-align="middle">
+          <mj-raw>
+            <tr>
+              <td align="left" class="logo img-center" style="font-size:0px;padding:0px 5px 0px 0px;word-break:break-word;">
+                <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;border-spacing:0px;">
+                  <tbody>
+                    <tr>
+                      <td style="width:160px;">
+                        <a href="#" target="_blank">
+                          <img alt="realtors logo" class="h-100 h-70" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/48f460c5-6895-8de8-1173-5b4f9fae5eab.jpg" style="border:0;display:block;outline:none;text-decoration:none;height:142px;width:100%;font-size:13px; object-fit:cover;object-position:center;" width="160" height="142" />
+                        </a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+          </mj-raw>
+        </mj-column>
+        <!--/ LISTING 3 Image2 -->
+
+        <!-- LISTING 3 Image 3 -->
+        <mj-column width="32%" vertical-align="middle">
+          <mj-raw>
+            <tr>
+              <td align="right" class="logo img-center" style="font-size:0px;padding:0px 0px 0px 5px;word-break:break-word;">
+                <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;border-spacing:0px;">
+                  <tbody>
+                    <tr>
+                      <td style="width:160px;">
+                        <a href="#" target="_blank">
+                          <img alt="realtors logo" class="h-100 h-70" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/1a27a2ef-4771-38aa-5827-86c8de369013.jpg" style="border:0;display:block;outline:none;text-decoration:none;height:142px;width:100%;font-size:13px;object-fit:cover;object-position:center;" width="160" height="142" />
+                        </a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </td>
+            </tr>
+          </mj-raw>
+        </mj-column>
+      </mj-group>
+    </mj-section>
+    <!--/ LISTING 3 Image 3 -->
+    <!--/ LISTING 3 Images 2 and 3 -->
+
+
+    <!-- LISTING 3 CTA Button-->
+    <mj-section css-class="section" background-color="#374bff" padding="32px 40px 30px 40px">
+      <mj-column width="100%">
+        <mj-button href="#" css-class="pt-1b " text-align="center" font-family="'Inter', Arial, sans-serif;" line-height="100%" inner-padding="16px 50px" background-color="#ffffff" font-size="16px" font-weight="bold" color="#374bff" border-radius="30px" padding="0px 0px 0px 0px" width="100%">
+          see listing</mj-button>
+      </mj-column>
+    </mj-section>
+    <!--/ LISTING 3 CTA Button-->
+    <!--/ LISTING 3-->
+
+
+
+
+
+    <!-- CONTACT ME -->
+    <mj-section background-color="#FFFFFF" css-class="section" padding="40px 40px 0px 40px">
+      <mj-column width="21%">
+        <mj-image css-class="img-center radius" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/43a50297-c45b-3933-f5c0-a105fa1fc39d.png" alt="Realtor Picture" width="100px" padding="0px 0px" align="left" />
+      </mj-column>
+
+      <mj-column css-class="" width="1%"></mj-column>
+
+      <mj-column css-class="" width="48%" padding="0px 0px 0px 0px">
+        <mj-text css-class="text-center" font-family="'Inter', Arial, sans-serif;" align="left" font-weight="bold" padding="16px 0px 0px 0px" font-size="18px" line-height="18px" color="#1d1d1d">
+          Contact Me
+        </mj-text>
+
+        <mj-social css-class="img-center" padding="6px 0 0px 0" font-size="13px" icon-size="22px" mode="vertical" align="left" font-family="'Inter', Arial, sans-serif;">
+
+          <mj-social-element href="mailto:myemail@gmail.com" css-class="social" border-radius="0" padding="0px 4px 0px 0px" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/a22c063d-b27a-9100-627d-085b5a452e19.png" alt="Email Icon">info@em.mogramprimerealty.com<br />
+          </mj-social-element>
+        </mj-social>
+
+        <mj-social css-class="img-center" padding="0px 0px 10px 0px" font-size="13px" icon-size="26px" mode="vertical" align="left" font-family="'Inter', Arial, sans-serif;">
+
+          <mj-social-element href="tel:5755554756" css-class="" border-radius="0" padding="0px 4px 0px 0px" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/96d32185-a164-3fe7-86e3-72e2ef1dad64.png" alt="phone Icon">(575) 555 4756
+          </mj-social-element>
+        </mj-social>
+      </mj-column>
+
+      <mj-column width="3%">
+      </mj-column>
+
+      <mj-column width="27%">
+        <mj-text font-family="'Inter', Arial, sans-serif;" align="left" css-class="text-center" font-weight="bold" padding="16px 0px 0px 0px" font-size="18px" line-height="18px" color="#1d1d1d">
+          Follow Me </mj-text>
+
+        <mj-social align="left" css-class="socials" padding="6px 0 10px 0" font-size="15px" icon-size="26px" mode="horizontal" font-family="'Inter', Arial, sans-serif;">
+
+          <mj-social-element href="#" border-radius="0" padding="0px 12px 0px 0px" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/784e454e-4836-0026-1533-2215d520353e.png" alt="Website Icon">
+          </mj-social-element>
+
+          <mj-social-element href="#" border-radius="0" padding="0px 12px 0px 0px" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/47027c27-3583-a230-a04d-25f1ee337852.png" alt="IFacebook Icon">
+          </mj-social-element>
+
+          <mj-social-element href="#" border-radius="0" padding="0px 0px 0px 0px" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/cfe3e954-9dab-8efa-ea12-817ed9092a85.png" alt="Instagram Icon">
+          </mj-social-element>
+        </mj-social>
+      </mj-column>
+    </mj-section>
+    <!-- / CONTACT ME -->
+
+     <!-- Address section -->
+    <mj-section background-color="#ffffff" css-class="section" padding="10px 30px 0px 30px">
+      <mj-column width="100%" vertical-align="middle">
+        <mj-text css-class="pt-2 text-center" font-family="'Inter', Arial, sans-serif" align="center" padding="0px 0px 0px 0px" font-size="12px" line-height="24px" color="#1d1d1d">
+          <p style="Margin:0"><b> Allure Real Estate</b></p>
+          <p style="Margin:0">715 Discovery Blvd, Suite 201</p>
+          <p style="Margin:0">San Antonio, TX 78248</p>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- / Address section -->
+
+    <!-- FOOTER -->
+    <mj-section background-color="#FFFFFF" css-class="section" padding="30px 30px 40px 30px">
+      <mj-column width="33%" vertical-align="middle">
+      </mj-column>
+      <mj-column width="33%" vertical-align="middle">
+        <mj-image css-class="w-130" src="https://mcusercontent.com/e51efecb07688fd439ba1fff1/images/a7faf674-e7ae-4447-8c64-e9a3ed4015df.png" alt="" width="120px" padding="0px 0px" align="center" />
+      </mj-column>
+      <mj-column width="33%" vertical-align="middle">
+        <mj-text css-class=" pt-2 text-center" font-family="'Inter', Arial, sans-serif;" align="right" font-weight="normal" padding="0px 0px 0px 0px" font-size="12px" text-decoration=" underline" line-height="18px" color="#1d1d1d">
+          Unsubscribe </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- / FOOTER -->
+
+
+  </mj-body>
+</mjml>
